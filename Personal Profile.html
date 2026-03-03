@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Infinitio Vitacielo Jefferson | Portfolio</title>
+    <style>
+        /* Core Vibe Settings */
+        body {
+            background-color: #0e153a;
+            color: #e2f3f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.6;
+        }
+
+        /* Container to keep everything neat */
+        .container {
+            max-width: 900px;
+            width: 90%;
+            padding: 40px 0;
+        }
+
+        /* Profile Header Section */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        /* This makes your photo circular! */
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #3d5af1;
+            box-shadow: 0 0 20px rgba(61, 90, 241, 0.4);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+        }
+
+        h1 {
+            color: #22d1ee;
+            font-size: 2.5rem;
+            margin: 15px 0 5px 0;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            font-style: italic;
+            opacity: 0.8;
+            color: #e2f3f5;
+        }
+
+        /* Slick Navigation */
+        nav {
+            background: rgba(61, 90, 241, 0.1);
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 20px 0;
+            border: 1px solid rgba(34, 209, 238, 0.2);
+        }
+
+        nav a {
+            color: #3d5af1;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #22d1ee;
+        }
+
+        /* Section Styling */
+        section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background: rgba(5, 76, 255, 0.135);
+            border-radius: 15px;
+        }
+
+        h2 {
+            border-left: 4px solid #3d5af1;
+            padding-left: 15px;
+            color: #22d1ee;
+        }
+
+        /* Modern Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+
+        th {
+            background-color: #3d5af1;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(13, 0, 255, 0.1);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px;
+            opacity: 0.5;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="foto keren diri.jpg" alt="Infinitio" class="profile-img">
+        <h1>Infinitio Vitacielo Jefferson</h1>
+        <p class="subtitle">Informatics Engineering Student at Universitas Ma Chung</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#work">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#research">Publications</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Currently pursuing a degree in <strong>Teknik Informatika</strong>. Passionate about merging reality with technology through AR/VR, Web, and Mobile development.</p>
+    </section>
+
+    <section id="work">
+        <h2>Work Experience</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Work</th>
+                    <th>Place</th>
+                    <th>Timeline</th>
+                    <th>Role</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Laundry Employee</td>
+                    <td>DM Laundry</td>
+                    <td>Feb 2025 - Present</td>
+                    <td>Operations & Cashier Management</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="skills">
+        <h2>Tech Stack</h2>
+        <ul style="column-count: 2;">
+            <li>Python</li>
+            <li>Java</li>
+            <li>HTML / CSS</li>
+            <li>AR/VR Development</li>
+            <li>Mobile (Android)</li>
+        </ul>
+    </section>
+
+    <section id="research">
+        <h2>Publications</h2>
+        <p>
+            <a href="https://docs.google.com/document/d/1tQqzOqe2nJ41_gUaqrykUD1odA8Dp09u-nGzUffOVHI/edit?usp=sharing" style="color:#22d1ee; text-decoration:none;">
+                ➔ Audit Komunikasi Bisnis pada DM Laundry
+            </a> 
+            <span style="opacity:0.6; font-size:0.9rem;">(Published Nov 2025)</span>
+        </p>
+    </section>
+
+    <section id="contact">
+        <h2>Let's Connect</h2>
+        <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+            <a href="https://www.linkedin.com/in/infinitio-v-jefferson-61ba2b32a" target="_blank" style="color: #3d5af1;">LinkedIn</a>
+            <a href="https://github.com/TioCoooL" target="_blank" style="color: #3d5af1;">GitHub</a>
+            <a href="mailto:infinitiovj@gmail.com" target="_blank" style="color: #3d5af1;">Email</a>
+            <a href="https://machung.ac.id/" target="_blank" style="color: #3d5af1;">Ma Chung</a>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Crafted with flow by Infinitio Jefferson
+    </footer>
+</div>
+
+</body>
+</html>
