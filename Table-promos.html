@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        .container {
+            display: flex; /* Mengaktifkan mode flexbox */
+            gap: 20px;    /* Memberikan jarak antar tabel */
+            flex-wrap: wrap; /* Agar tabel pindah ke bawah jika layar sempit */
+        }
+        
+        table, td , th{
+            border: 1px solid red;
+            border-collapse: collapse;
+        }
+    </style>
+    <body>
+        <div class="container">    
+            <table>
+                <tr>
+                    <th><b>Promo 1</b></th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>2 fried chicken</p>
+                        <p>2 Cola</p>
+                        <p>1 Rice</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td><p>IDR. 55.000,-</p></td>
+                </tr>
+            </table>
+            <br>
+            <table>
+                <tr>
+                    <th><b>Promo 2</b></th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>4 fried chicken</p>
+                        <p>2 Cola</p>
+                        <p>2 Rice</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td><p>IDR. 80.000,-</p></td>
+                </tr>
+            </table>
+            <br>
+            <table>
+                <tr>
+                    <th><b>Promo 3</b></th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>8 fried chicken</p>
+                        <p>4 Cola</p>
+                        <p>4 Rice</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td><p>IDR. 120.000,-</p></td>
+                </tr>
+            </table>
+        </div>
+    </body>
+</html>
